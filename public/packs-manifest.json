@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-06",
+  "updated": "2026-12-06",
   "note": "Boyutlar yaklaşık (sizeApprox). sha256 boş ise indirme sonrası doğrulama yapılmaz. Kiwix dosya adlarındaki _2026-10 tarihi yayın öncesi güncel sürümle değiştirilmelidir. Fener modelleri: 2 GB'ı aşan modeller llama-gguf-split ile parçalara bölünür; parçalar aynı 'group' değerini taşır ve hepsi kurulunca tek model olarak kullanılır. 'ses' paketleri Whisper ONNX dosyalarını içeren tek bir tar dosyasıdır; içerik ve kaynak adresleri 'contents' alanındadır. Ayrıntı: docs/FENER_MODELLER.md",
   "packs": [
     {
@@ -1151,9 +1151,9 @@
       "name": "Türkiye haritası — genel (z0–10)",
       "desc": "İl, ilçe ve ana yollar. Mahalle ve sokak ayrıntısı yok.",
       "file": "turkiye-genel-z10.pmtiles",
-      "size": 45933805,
+      "size": 46001934,
       "sizeApprox": false,
-      "sha256": "91ff55a4a7b683c5238fee55d749e900649e7fa36f056b860f99f664723c5ba6",
+      "sha256": "25a62b96d035c51add3bfc4d3cec9c35ed718a509bbef93daf1ce23ebc3d3c6a",
       "tier": "temel",
       "urls": [
         "https://huggingface.co/datasets/akilcantasi/paketler/resolve/main/harita/turkiye-genel-z10.pmtiles"
@@ -1167,9 +1167,9 @@
       "name": "Türkiye haritası — sokak ayrıntılı (z0–14)",
       "desc": "Sokaklar, binalar ve yürüme yolları dahil tüm Türkiye (z0–14).",
       "file": "turkiye.pmtiles",
-      "size": 728457041,
+      "size": 730106515,
       "sizeApprox": false,
-      "sha256": "d111509863bfa79e7be1403cf4b6bf41b58b270dc58979ce7eeaf6f6d48852ea",
+      "sha256": "809c64be44974cd767c37707ad16f020e3ef94d4bbc541820b8773a8fc8e5c80",
       "tier": "standart",
       "urls": [
         "https://huggingface.co/datasets/akilcantasi/paketler/resolve/main/harita/turkiye.pmtiles"
@@ -1183,9 +1183,9 @@
       "name": "Afet noktaları — Türkiye",
       "desc": "Toplanma alanları, hastane ve sağlık ocakları, eczaneler, içme suyu noktaları ve barınaklar. Hazır paket olarak hızlıca iner; gerekirse cihazda OpenStreetMap'ten yeniden oluşturulur.",
       "file": "turkiye-afet-noktalari.geojson",
-      "size": 10390348,
+      "size": 10372524,
       "sizeApprox": false,
-      "sha256": "d41f9cb6a07f17edab1f2ae06b03f6bcd65e01f4903c6d59dbdb1926b2835ce3",
+      "sha256": "78c85f51ccb509f84c927f918d1de54f3e695700effae2858fa5da3f77444444",
       "tier": "temel",
       "urls": [
         "https://huggingface.co/datasets/akilcantasi/paketler/resolve/main/noktalar/turkiye-afet-noktalari.geojson",
@@ -1201,7 +1201,7 @@
       "name": "Hava ve iklim — Türkiye (81 il)",
       "desc": "Her il için ay ay iklim normalleri (sıcaklık, don, yağış) ve önümüzdeki 6–7 ayın mevsimsel eğilimi: normalden sıcak mı soğuk mu, yağışlı mı kurak mı. Gün gün hava durumu değildir. Her ay yenilenir.",
       "file": "hava-iklim-tr.json",
-      "size": 57489,
+      "size": 57645,
       "sizeApprox": false,
       "tier": "temel",
       "urls": [
@@ -1210,7 +1210,7 @@
       "license": "CC BY 4.0 (ECMWF SEAS5, Open-Meteo.com) · NASA POWER",
       "source": "ECMWF SEAS5 mevsimsel tahmin (Open-Meteo üzerinden), NASA POWER iklim verisi",
       "howto": "Aylık GitHub işinde tools/hava/hava-paketi.mjs ile üretilir (her ayın 6'sı; SEAS5 ayın 5'inde yenilenir).",
-      "sha256": "9c2e7f18ba11720de47c67d8384e2c24aeae2b74376bb292c77e8154f8c89104"
+      "sha256": "8629a138580848dfbc9766238c0d3a9b27e2ed75282b4a775afd12b4307f6c26"
     },
     {
       "id": "kendine-yetmek",
